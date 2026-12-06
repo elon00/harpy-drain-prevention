@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms harpy_drain_prevention_reentrancy_blocked
+#print axioms harpy_drain_prevention_underpaid_rejected
+#print axioms harpy_drain_prevention_zero_owner_rejected
+#print axioms harpy_drain_prevention_mint_preserves_cap
+#print axioms harpy_drain_prevention_mint_conserves_supply_diff
+end LeanVerify
